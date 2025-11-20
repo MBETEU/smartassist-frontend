@@ -1,0 +1,105 @@
+/* Container global */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom right, white, white);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+/* Card */
+.login-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px 50px;
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+  text-align: center;
+  width: 420px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Titre */
+.login-title {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color:#0d47a1
+}
+
+/* Formulaire */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.login-input {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.85);
+  color: #0d47a1;
+}
+
+.login-input:focus {
+  background: white;
+  box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.8);
+}
+
+/* Bouton connexion */
+.login-submit {
+  padding: 14px;
+  background: #ffca28;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  color: #0d47a1;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-submit:hover {
+  background: #ffe082;
+}
+
+/* Erreur */
+.login-error {
+  color: #ff6b6b;
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+/* Lien vers registre */
+.login-register-text {
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.login-register-link {
+  color: #ffca28;
+  margin-left: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-register-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-card {
+    width: 90%;
+    padding: 30px 20px;
+  }
+
+  .login-title {
+    font-size: 1.7rem;
+  }
+}

@@ -68,3 +68,13 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+Stack technique
+• 	React avec  pour la navigation
+• 	Axios pour la communication avec l’API backend
+• 	CSS Flexbox/Grid pour une mise en page adaptable
+• 	Intégration avec une API FastAPI (voir smartAssist-backend)
+
+🚀 Objectif
+Ce projet vise à démontrer l’intégration fluide entre une interface utilisateur moderne et des services IA backend, dans un contexte de productivité personnelle ou professionnelle. Il met l’accent sur la clarté du code, la modularité et l’expérience utilisateur.

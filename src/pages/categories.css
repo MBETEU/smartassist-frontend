@@ -1,0 +1,139 @@
+.cat-container {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.cat-card {
+  width: 650px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.1);
+}
+
+.cat-title {
+  color: #0d47a1;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.cat-add {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.cat-input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.cat-input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0px 0px 6px rgba(26,115,232,0.4);
+  outline: none;
+}
+
+.cat-btn {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Bouton bleu */
+.cat-btn.add {
+  background: #1a73e8;
+  color: white;
+}
+.cat-btn.add:hover {
+  background: #0d47a1;
+}
+
+/* Bouton edition jaune */
+.cat-btn.edit {
+  background: #ffca28;
+  color: #0d47a1;
+}
+.cat-btn.edit:hover {
+  background: #ffb300;
+}
+
+/* Bouton rouge */
+.cat-btn.delete {
+  background: #e53935;
+  color: white;
+}
+.cat-btn.delete:hover {
+  background: #b71c1c;
+}
+
+/* Liste catégories */
+.cat-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cat-name {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #0d47a1;
+}
+
+.cat-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* MODALE */
+.edit-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.edit-modal {
+  background: white;
+  padding: 25px;
+  width: 380px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.edit-modal h3 {
+  margin-bottom: 15px;
+  color: #0d47a1;
+}
+
+.edit-modal-actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
