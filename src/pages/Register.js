@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { registerUser } from "../api/authApi";
-import "./register.css";
+import "../styles/register.css";
 import { useNavigate } from "react-router-dom";
 
 export default function Register() {

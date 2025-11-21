@@ -78,3 +78,6 @@ Stack technique
 
 🚀 Objectif
 Ce projet vise à démontrer l’intégration fluide entre une interface utilisateur moderne et des services IA backend, dans un contexte de productivité personnelle ou professionnelle. Il met l’accent sur la clarté du code, la modularité et l’expérience utilisateur.
+
+### commande Pour installer le package pour les daigramme ###
+npm install chart.js react-chartjs-2

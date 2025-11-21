@@ -6,7 +6,7 @@ import {
   updateNote,
 } from "../api/noteApi";
 import { getCategories } from "../api/categoryApi";
-import "./notes.css";
+import "../styles/notes.css";
 import { useNavigate } from "react-router-dom";
 
 export default function Notes() {

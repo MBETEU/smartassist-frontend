@@ -2,7 +2,7 @@ import { useState, useContext } from "react";
 import { loginUser } from "../api/authApi";
 import { AuthContext } from "../context/AuthContext";
 import { useNavigate } from "react-router-dom";
-import "./login.css";
+import "../styles/login.css";
 
 export default function Login() {
   const { login } = useContext(AuthContext);

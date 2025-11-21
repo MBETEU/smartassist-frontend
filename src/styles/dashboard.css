@@ -1,0 +1,76 @@
+/* -------- PAGE LAYOUT -------- */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 40px;
+}
+
+/* -------- TITRES -------- */
+.dashboard-content h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* -------- BOÎTES DE STATISTIQUES -------- */
+.stats-container {
+  margin-top: 25px;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: white;
+  padding: 20px;
+  width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+}
+
+.stat-box:hover {
+  transform: translateY(-3px);
+}
+
+.stat-box h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.stat-box p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #4a4a4a;
+}
+
+/* -------- DIAGRAMME -------- */
+.chart-container {
+  width: 100%;
+  max-width: 700px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 768px) {
+  .stats-container {
+    flex-direction: column;
+  }
+
+  .stat-box {
+    width: 100%;
+  }
+
+  .chart-container {
+    max-width: 100%;
+  }
+}
